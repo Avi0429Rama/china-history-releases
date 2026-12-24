@@ -8,7 +8,7 @@
 
 其他下载的地方：
 
-- [Google Drive](https://drive.google.com/drive/folders/1se_EUvXat5OE84jKHx1DHhAShEDoICJi)：不用登录
+- [Google Drive](https://drive.google.com/drive/mobile/folders/1se_EUvXat5OE84jKHx1DHhAShEDoICJi)：不用登录
 - [Telegram 频道](https://t.me/s/Avi_0429_app)：不用账号也能看，下载要用 Telegram，旧版本也在这里
 
 安装前请看：
