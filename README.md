@@ -1,6 +1,6 @@
-# 中国历史
+# 山河史图
 
-「中国历史」安卓 App 的安装包、版本说明和[网站](https://avi0429rama.github.io/china-history-releases/)。
+[「山河史图」网站](https://avi0429rama.github.io/china-history-releases/)，和安卓 App「中国历史」的安装包、版本说明。App 装好后的名字还是「中国历史」，下次更新才会改成「山河史图」。
 
 ## 下载
 
