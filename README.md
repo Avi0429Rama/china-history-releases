@@ -4,7 +4,7 @@
 
 ## 下载
 
-**[山河史图_3.2.0.apk](https://github.com/Avi0429Rama/china-history-releases/raw/main/%E5%B1%B1%E6%B2%B3%E5%8F%B2%E5%9B%BE_3.2.0.apk)**（v3.2.0 · 2026-12-31 · 16.6 MB）
+**[山河史图_3.2.0.apk](https://github.com/Avi0429Rama/china-history-releases/raw/main/%E5%B1%B1%E6%B2%B3%E5%8F%B2%E5%9B%BE_3.2.0.apk)**（v3.2.0 · 2026-12-31 · 17.5 MB）
 
 其他下载的地方：
 
